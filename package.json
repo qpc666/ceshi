@@ -1,0 +1,30 @@
+
+{
+  "name": "hubei-files-manager",
+  "productName": "湖北总队组教处文件管理器",
+  "version": "1.0.0",
+  "description": "数字化档案管理系统",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "author": "Internal Dev",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.0"
+  },
+  "build": {
+    "appId": "com.hubei.filesmanager",
+    "win": {
+      "target": "nsis",
+      "icon": "icon.ico"
+    },
+    "directories": {
+      "output": "dist"
+    }
+  }
+}
